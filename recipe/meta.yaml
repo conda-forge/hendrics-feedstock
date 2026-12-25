@@ -1,5 +1,5 @@
 {% set name = "hendrics" %}
-{% set version = "8.5.1" %}
+{% set version = "8.6.1" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: "{{ version }}"
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/hendrics-{{ version }}.tar.gz
-  sha256: 561c1674147116410e51cd2468632681615686cc76d62be2959ef0bc9aefc5c1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/hendrics-{{ version }}.tar.gz
+  sha256: 8aa9d4ba1c9c777f7cde27c3f77e021675d78ec0035a314afac10198b05d5039
 
 build:
   number: 0
